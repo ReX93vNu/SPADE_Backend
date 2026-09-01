@@ -1,0 +1,57 @@
+# ==========================================
+# Python & Virtual Environments
+# ==========================================
+# Virtual environment folder
+venv/
+env/
+.venv/
+
+# Compiled python files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packages
+*.egg
+*.egg-info/
+.eggs/
+
+# ==========================================
+# Django Specifics
+# ==========================================
+
+# SQLite database files
+db.sqlite3
+db.sqlite3-journal
+
+# Local static and media files
+staticfiles/
+media/
+public/
+
+
+# Env Variables & Secrets
+.env
+.env.local
+.env.production
+*.env
+
+# Code Editors & IDEs
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+
+# Operating System Files
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS (in case naay richked)
+.DS_Store
+.AppleDouble
+.LSOverride
